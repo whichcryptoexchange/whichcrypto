@@ -1,0 +1,30 @@
+id: altery-connect-eu-b-v
+brand: Altery Connect EU B.V
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-04'
+entities:
+- lei: 984500503M8DF9A49333
+  legal_name: Altery Connect EU B.V
+  commercial_name: Altery Connect EU B.V
+  home_state: NL
+  regulator: Netherlands Authority for the Financial Markets (AFM)
+  website: https://www.altery.com/
+  records:
+  - authorised: '2026-11-23'
+    withdrawn: null
+    status: authorised
+    services:
+    - c
+    - d
+    - j
+    passported_to: []
+    last_update: '2026-11-23'
+countries:
+  NL:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Altery Connect EU B.V
