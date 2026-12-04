@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-04'
 entities:
 - lei: 529900BSNR4XPZ6WBK17
   legal_name: Coinfinity GmbH
@@ -25,9 +25,10 @@ entities:
     passported_to:
     - AT
     - DE
+    - IE
     - LI
     - LU
-    last_update: '2025-12-19'
+    last_update: '2026-12-02'
 countries:
   AT:
     status: licensed
@@ -35,6 +36,11 @@ countries:
     via: home_state
     entity: Coinfinity GmbH
   DE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Coinfinity GmbH
+  IE:
     status: licensed
     regime: MiCA
     via: mica_passporting

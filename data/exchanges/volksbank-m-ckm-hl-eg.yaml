@@ -1,0 +1,29 @@
+id: volksbank-m-ckm-hl-eg
+brand: Volksbank Möckmühl eG
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-04'
+entities:
+- lei: 5299005E4SU83YHLHL56
+  legal_name: Volksbank Möckmühl eG
+  commercial_name: Volksbank Möckmühl eG
+  home_state: DE
+  regulator: Federal Financial Supervisory Authority (BaFin)
+  website: www.voba-moeckmuehl.de
+  records:
+  - authorised: '2026-11-30'
+    withdrawn: null
+    status: authorised
+    services:
+    - e
+    passported_to:
+    - DE
+    last_update: '2026-11-30'
+countries:
+  DE:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Volksbank Möckmühl eG
