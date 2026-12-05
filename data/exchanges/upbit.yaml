@@ -40,6 +40,12 @@ notable_incidents:
     url: https://www.cryptoglobe.com/latest/2019/12/upbit-s-hackers-start-spreading-out-the-stolen-ethereum/
   retrieved: '2026-10-31'
 news_mentions:
+- source: Cointelegraph
+  category: general
+  title: Upbit parent co-founder tenders resignation over regulatory hurdles
+  url: https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-03'
+  retrieved: '2026-12-05'
 - source: The Block
   category: general
   title: MoonPay, Upbit parent Dunamu explore collaboration on stablecoin payments, GIWA expansion

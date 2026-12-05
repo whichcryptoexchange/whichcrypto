@@ -203,6 +203,12 @@ countries:
     via: mica_passporting
     entity: Standard Chartered Luxembourg S.A
 news_mentions:
+- source: The Block
+  category: general
+  title: Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks
+  url: https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663
+  published: '2026-12-04'
+  retrieved: '2026-12-05'
 - source: Cointelegraph
   category: general
   title: Standard Chartered forecasts SKY rising fivefold to $0.325 by 2028
