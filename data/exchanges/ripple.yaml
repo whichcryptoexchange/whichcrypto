@@ -297,3 +297,11 @@ company_facts:
   registration_status: issued
   entity_creation_date: '2025-04-03'
   retrieved: '2026-08-12'
+news_mentions:
+- source: The Block
+  category: general
+  title: Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade
+    security
+  url: https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165
+  published: '2026-12-04'
+  retrieved: '2026-12-05'

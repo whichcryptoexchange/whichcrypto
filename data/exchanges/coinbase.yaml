@@ -296,6 +296,24 @@ third_party_reviews:
   retrieved: '2026-12-03'
 news_mentions:
 - source: Cointelegraph
+  category: regulatory
+  title: Bronx man charged with $6M crypto theft in Coinbase impersonation fraud
+  url: https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-05'
+  retrieved: '2026-12-05'
+- source: The Block
+  category: general
+  title: Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle
+  url: https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140
+  published: '2026-12-04'
+  retrieved: '2026-12-05'
+- source: Cointelegraph
+  category: general
+  title: Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing
+  url: https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-03'
+  retrieved: '2026-12-05'
+- source: Cointelegraph
   category: general
   title: Kazakhstan court orders curbs on Coinbase, BingX and four others
   url: https://cointelegraph.com/news/kazakhstan-court-limits-coinbase-bingx-four?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
@@ -326,25 +344,6 @@ news_mentions:
   url: https://www.theblock.co/news/regulation/2026-09-24-brooklyn-man-12-years-scheme-416231
   published: '2026-09-24'
   retrieved: '2026-09-26'
-- source: The Block
-  category: general
-  title: Coinbase rebrands Base App back to Coinbase Wallet after just over a year as social experiment
-    falls short
-  url: https://www.theblock.co/news/defi/2026-09-10-coinbase-rebrands-base-app-back-to-coinbase-wallet-after-just-over-a-year-as-social-experiment-falls-short-414115
-  published: '2026-09-10'
-  retrieved: '2026-09-13'
-- source: The Block
-  category: general
-  title: Coinbase, Moov to bring stablecoin payment infrastructure to community banks and credit unions
-  url: https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153
-  published: '2026-09-10'
-  retrieved: '2026-09-13'
-- source: The Block
-  category: general
-  title: Coinbase-backed Router Protocol to shut down, burn 303 million ROUTE tokens
-  url: https://www.theblock.co/news/defi/2026-09-06-coinbase-backed-router-protocol-to-shut-down-burn-303-million-route-tokens-413618
-  published: '2026-09-06'
-  retrieved: '2026-09-08'
 company_facts:
 - lei: 984500F14CA4571AAC11
   registered_office:

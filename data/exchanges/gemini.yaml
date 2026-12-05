@@ -270,6 +270,12 @@ third_party_reviews:
 news_mentions:
 - source: Cointelegraph
   category: general
+  title: Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning
+  url: https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-04'
+  retrieved: '2026-12-05'
+- source: Cointelegraph
+  category: general
   title: Gemini posts $108M Q2 net loss despite 37% revenue growth
   url: https://cointelegraph.com/news/gemini-45m-q2-revenue-financial-services?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
   published: '2026-08-14'
