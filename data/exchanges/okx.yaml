@@ -253,9 +253,9 @@ countries:
 third_party_reviews:
 - source: App Store
   rating: 4.58
-  count: 23118
+  count: 23172
   url: https://apps.apple.com/us/app/okx-buy-bitcoin-btc-crypto/id1327268470?uo=4
-  retrieved: '2026-12-03'
+  retrieved: '2026-12-09'
 company_facts:
 - lei: 54930069NLWEIGLHXU42
   registered_office:
