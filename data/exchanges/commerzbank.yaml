@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-10'
 entities:
 - lei: 851WYGNLUQLFZBSYGB56
   legal_name: Commerzbank Aktiengesellschaft
@@ -23,6 +23,14 @@ entities:
     - DE
     - IT
     last_update: '2025-10-20'
+  - authorised: '2026-10-21'
+    withdrawn: null
+    status: authorised
+    services:
+    - e
+    passported_to:
+    - DE
+    last_update: '2026-12-07'
 countries:
   DE:
     status: licensed

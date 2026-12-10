@@ -1,0 +1,32 @@
+id: blockforia
+brand: Blockforia
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: null
+  legal_name: Bifinance EOOD
+  commercial_name: Blockforia
+  home_state: BG
+  regulator: Financial Supervision Commission (FSC)
+  website: https://blockforia.com/
+  records:
+  - authorised: '2026-12-03'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - c
+    - d
+    - j
+    passported_to:
+    - BG
+    last_update: '2026-12-03'
+countries:
+  BG:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Bifinance EOOD
