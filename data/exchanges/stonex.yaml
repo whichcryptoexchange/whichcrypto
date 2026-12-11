@@ -225,3 +225,10 @@ company_facts:
   registration_status: issued
   entity_creation_date: '2023-11-08'
   retrieved: '2026-08-12'
+news_mentions:
+- source: The Block
+  category: general
+  title: 'Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX'
+  url: https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239
+  published: '2026-12-10'
+  retrieved: '2026-12-11'

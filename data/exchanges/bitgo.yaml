@@ -261,6 +261,12 @@ countries:
 news_mentions:
 - source: The Block
   category: general
+  title: Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says
+  url: https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761
+  published: '2026-12-11'
+  retrieved: '2026-12-11'
+- source: The Block
+  category: general
   title: BitGo launches innovation unit to design crypto’s next breakout application
   url: https://www.theblock.co/news/business/2026-10-21-bitgo-launches-research-unit-421502
   published: '2026-10-21'
