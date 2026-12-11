@@ -235,6 +235,12 @@ countries:
     reg_number: '29460378'
     since: '2025-11-14'
 news_mentions:
+- source: Cointelegraph
+  category: regulatory
+  title: Blockchain.com among first crypto exchanges registered by Nigerian SEC
+  url: https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-11'
+  retrieved: '2026-12-11'
 - source: The Block
   category: general
   title: Blockchain.com rolls out crypto options as it pursues US derivatives licenses

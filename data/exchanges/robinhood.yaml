@@ -230,6 +230,12 @@ countries:
 news_mentions:
 - source: Cointelegraph
   category: general
+  title: Robinhood event contracts increase 117% as crypto trading volume nearly halves
+  url: https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-11'
+  retrieved: '2026-12-11'
+- source: Cointelegraph
+  category: general
   title: Robinhood’s crypto volume increases 61% in August, still down 38% YoY
   url: https://cointelegraph.com/news/robinhoods-crypto-volume-rebounds-august?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
   published: '2026-09-11'
