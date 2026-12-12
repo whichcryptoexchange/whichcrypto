@@ -1,0 +1,58 @@
+id: stackinsat
+brand: STACKINSAT
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: 9695001QQ8Y9VMBBQP62
+  legal_name: STACKINSAT SAS
+  commercial_name: STACKINSAT
+  home_state: FR
+  regulator: Autorité des Marchés Financiers (AMF)
+  website: https://stackinsat.com/
+  records:
+  - authorised: '2026-12-03'
+    withdrawn: null
+    status: authorised
+    services:
+    - g
+    passported_to:
+    - BE
+    - DE
+    - ES
+    - LU
+    - NL
+    last_update: '2026-12-03'
+countries:
+  BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: STACKINSAT SAS
+  DE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: STACKINSAT SAS
+  ES:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: STACKINSAT SAS
+  FR:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: STACKINSAT SAS
+  LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: STACKINSAT SAS
+  NL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: STACKINSAT SAS

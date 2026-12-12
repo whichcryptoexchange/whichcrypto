@@ -1,0 +1,30 @@
+id: hillgate-finance-b-v
+brand: Hillgate Finance B.V
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: 98450007BXF8A6083F77
+  legal_name: Hillgate Finance B.V
+  commercial_name: Hillgate Finance B.V
+  home_state: NL
+  regulator: Netherlands Authority for the Financial Markets (AFM)
+  website: https://www.hillgate.com/
+  records:
+  - authorised: '2026-12-09'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - e
+    - j
+    passported_to: []
+    last_update: '2026-12-10'
+countries:
+  NL:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Hillgate Finance B.V

@@ -1,0 +1,49 @@
+id: venga
+brand: VENGA
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: 95980056YZ3H2T2ADP41
+  legal_name: VENGA EUROPE S.L
+  commercial_name: VENGA
+  home_state: ES
+  regulator: Comision Nacional del Mercado de Valores (CNMV)
+  website: www.venga.com
+  records:
+  - authorised: '2026-11-20'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - e
+    - j
+    passported_to:
+    - DE
+    - ES
+    - FR
+    - PL
+    last_update: '2026-11-23'
+countries:
+  DE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: VENGA EUROPE S.L
+  ES:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: VENGA EUROPE S.L
+  FR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: VENGA EUROPE S.L
+  PL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: VENGA EUROPE S.L

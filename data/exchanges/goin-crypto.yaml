@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-10'
 entities:
 - lei: 959800BLRZ4Z36U5HK79
   legal_name: PRAKMA MARKETS S.L
@@ -21,22 +21,166 @@ entities:
     - g
     - j
     passported_to:
+    - AT
+    - BE
+    - BG
+    - CY
+    - CZ
+    - DE
+    - DK
+    - EE
     - ES
+    - FI
     - FR
+    - GR
+    - HR
+    - HU
+    - IE
     - IT
-    last_update: '2026-10-09'
+    - LT
+    - LU
+    - LV
+    - MT
+    - NL
+    - PL
+    - PT
+    - RO
+    - SE
+    - SI
+    - SK
+    last_update: '2026-11-23'
 countries:
+  AT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  BG:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  CY:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  CZ:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  DE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  DK:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  EE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
   ES:
     status: licensed
     regime: MiCA
     via: home_state
+    entity: PRAKMA MARKETS S.L
+  FI:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
     entity: PRAKMA MARKETS S.L
   FR:
     status: licensed
     regime: MiCA
     via: mica_passporting
     entity: PRAKMA MARKETS S.L
+  GR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  HR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  HU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  IE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
   IT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  LT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  LV:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  MT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  NL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  PL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  PT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  RO:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  SE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  SI:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: PRAKMA MARKETS S.L
+  SK:
     status: licensed
     regime: MiCA
     via: mica_passporting

@@ -1,0 +1,31 @@
+id: miqa
+brand: Miqa
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: 6488HYN2NH345I38G641
+  legal_name: UAB Miqa
+  commercial_name: Miqa
+  home_state: LT
+  regulator: Bank of Lithuania (LSC)
+  website: https://www.miqa.lt
+  records:
+  - authorised: '2026-12-03'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - e
+    - g
+    - j
+    passported_to: []
+    last_update: '2026-12-07'
+countries:
+  LT:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: UAB Miqa

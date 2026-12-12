@@ -1,0 +1,29 @@
+id: volksbank-rhein-lippe-eg
+brand: Volksbank Rhein-Lippe eG
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-10'
+entities:
+- lei: 529900306OMJF3XB1F61
+  legal_name: Volksbank Rhein-Lippe eG
+  commercial_name: Volksbank Rhein-Lippe eG
+  home_state: DE
+  regulator: Federal Financial Supervisory Authority (BaFin)
+  website: www.volksbank-rhein-lippe.de
+  records:
+  - authorised: '2026-12-30'
+    withdrawn: null
+    status: authorised
+    services:
+    - e
+    passported_to:
+    - DE
+    last_update: '2026-12-07'
+countries:
+  DE:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Volksbank Rhein-Lippe eG

@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-10'
 entities:
 - lei: 724500QZRWKCU8D2L569
   legal_name: Digital Currency Services B.V
@@ -21,13 +21,25 @@ entities:
     - c
     - j
     passported_to:
+    - FI
     - NL
-    last_update: '2026-06-30'
+    - 'NO'
+    last_update: '2026-11-19'
 countries:
+  FI:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Digital Currency Services B.V
   NL:
     status: licensed
     regime: MiCA
     via: home_state
+    entity: Digital Currency Services B.V
+  'NO':
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
     entity: Digital Currency Services B.V
 company_facts:
 - lei: 724500QZRWKCU8D2L569

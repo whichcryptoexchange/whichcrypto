@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-10'
 entities:
 - lei: 969500E5GFHK2RKF8251
   legal_name: COINHOUSE SAS
@@ -25,12 +25,36 @@ entities:
     - i
     - j
     passported_to:
+    - AT
     - BE
+    - CY
+    - DE
     - ES
+    - GR
+    - IE
+    - IT
     - LU
+    - MT
+    - NL
+    - RO
     last_update: '2026-05-07'
 countries:
+  AT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
   BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  CY:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  DE:
     status: licensed
     regime: MiCA
     via: mica_passporting
@@ -45,7 +69,37 @@ countries:
     regime: MiCA
     via: home_state
     entity: COINHOUSE SAS
+  GR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  IE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  IT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
   LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  MT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  NL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: COINHOUSE SAS
+  RO:
     status: licensed
     regime: MiCA
     via: mica_passporting
