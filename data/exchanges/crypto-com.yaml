@@ -10,7 +10,7 @@ sources:
   retrieved: '2026-11-24'
 - name: Canada FINTRAC MSB Registry
   url: https://fintrac-canafe.canada.ca/msb-esm/reg-eng
-  retrieved: '2026-12-03'
+  retrieved: '2026-12-09'
 - name: Dubai VARA Public Register
   url: https://www.vara.ae/en/licenses-and-register/public-register/
   retrieved: '2026-10-22'
@@ -111,7 +111,7 @@ countries:
     entity: FORIS DAX INC.
     reg_number: M21385577
     since: '2021-02-18'
-    expires: '2026-12-18'
+    expires: '2028-11-17'
   - status: registered
     regime: Canada MSB registration
     via: msb_register
