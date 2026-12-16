@@ -311,9 +311,9 @@ countries:
 third_party_reviews:
 - source: App Store
   rating: 4.71
-  count: 26714
+  count: 26746
   url: https://apps.apple.com/at/app/bitpanda-krypto-aktien-etf/id1449018960?uo=4
-  retrieved: '2026-12-09'
+  retrieved: '2026-12-16'
 news_mentions:
 - source: Cointelegraph
   category: regulatory
