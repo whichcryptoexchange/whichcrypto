@@ -5,7 +5,7 @@ website: https://www.paypal.com/
 sources:
 - name: NY DFS List of Licensed Virtual Currency Entities
   url: https://www.dfs.ny.gov/virtual_currency_businesses
-  retrieved: '2026-11-27'
+  retrieved: '2026-12-18'
 entities: []
 countries:
   US:
@@ -14,8 +14,3 @@ countries:
     via: ny_dfs_register
     entity: PayPal Digital, Inc.
     since: 2024-05
-  - status: licensed
-    regime: NY DFS Virtual Currency & Money Transmitter Licenses (BitLicense)
-    via: ny_dfs_register
-    entity: PayPal, Inc.
-    since: 2022-06
