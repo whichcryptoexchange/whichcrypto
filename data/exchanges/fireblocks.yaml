@@ -14,3 +14,10 @@ countries:
     via: ny_dfs_register
     entity: Fireblocks Trust Company, LLC
     since: 2024-08
+news_mentions:
+- source: Cointelegraph
+  category: general
+  title: Fireblocks claims its security tool prevented $500M in potential crypto theft
+  url: https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-17'
+  retrieved: '2026-12-19'
