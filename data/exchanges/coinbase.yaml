@@ -10,7 +10,7 @@ sources:
   retrieved: '2026-11-24'
 - name: Canada FINTRAC MSB Registry
   url: https://fintrac-canafe.canada.ca/msb-esm/reg-eng
-  retrieved: '2026-12-03'
+  retrieved: '2026-12-23'
 - name: Singapore MAS Financial Institutions Directory
   url: https://eservices.mas.gov.sg/fid/institution
   retrieved: '2026-12-17'
@@ -106,8 +106,8 @@ countries:
     via: msb_register
     entity: COINBASE CANADA
     reg_number: M22815925
-    since: '2022-12-09'
-    expires: '2027-03-06'
+    since: '2022-09-12'
+    expires: '2027-06-03'
   - status: registered
     regime: Canada MSB registration
     via: msb_register
