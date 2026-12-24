@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-24'
 entities:
 - lei: 549300CQ9NLEHMRCU505
   legal_name: CECABANK S.A
@@ -22,12 +22,30 @@ entities:
     - j
     passported_to:
     - ES
+    - IE
+    - LU
+    - PT
     last_update: '2025-08-07'
 countries:
   ES:
     status: licensed
     regime: MiCA
     via: home_state
+    entity: CECABANK S.A
+  IE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: CECABANK S.A
+  LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: CECABANK S.A
+  PT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
     entity: CECABANK S.A
 company_facts:
 - lei: 549300CQ9NLEHMRCU505

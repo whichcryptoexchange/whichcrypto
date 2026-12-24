@@ -1,0 +1,35 @@
+id: arkea
+brand: ARKEA
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-24'
+entities:
+- lei: 969500EYUH381IUM2589
+  legal_name: ARKEA DIRECT BANK SA
+  commercial_name: ARKEA
+  home_state: FR
+  regulator: Autorité des Marchés Financiers (AMF)
+  website: https://www.keytradebank.be
+  records:
+  - authorised: '2026-12-10'
+    withdrawn: null
+    status: authorised
+    services:
+    - g
+    passported_to:
+    - BE
+    - FR
+    last_update: '2026-12-10'
+countries:
+  BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: ARKEA DIRECT BANK SA
+  FR:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: ARKEA DIRECT BANK SA

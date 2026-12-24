@@ -1,0 +1,32 @@
+id: autopay
+brand: Autopay
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-24'
+entities:
+- lei: 259400ES9KZ2TPBKUX43
+  legal_name: Autopay Europe SIA
+  commercial_name: Autopay
+  home_state: LV
+  regulator: Latvijas Banka
+  website: www.https://autopay.eu/
+  records:
+  - authorised: '2026-12-16'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - c
+    - d
+    - e
+    - j
+    passported_to: []
+    last_update: '2026-12-18'
+countries:
+  LV:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Autopay Europe SIA

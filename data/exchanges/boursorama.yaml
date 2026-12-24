@@ -1,0 +1,29 @@
+id: boursorama
+brand: BOURSORAMA
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-24'
+entities:
+- lei: 9695003SJ7Z9C9HIGV14
+  legal_name: BOURSORAMA SA
+  commercial_name: BOURSORAMA
+  home_state: FR
+  regulator: Autorité des Marchés Financiers (AMF)
+  website: https://www.boursorama.com
+  records:
+  - authorised: '2026-12-10'
+    withdrawn: null
+    status: authorised
+    services:
+    - g
+    passported_to:
+    - FR
+    last_update: '2026-12-10'
+countries:
+  FR:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: BOURSORAMA SA

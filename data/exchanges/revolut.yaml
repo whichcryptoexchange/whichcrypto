@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-24'
 - name: UK FCA Register
   url: https://register.fca.org.uk/
   retrieved: '2026-11-24'
@@ -43,6 +43,7 @@ entities:
     - FR
     - GR
     - HR
+    - HU
     - IE
     - IS
     - IT
@@ -59,7 +60,7 @@ entities:
     - SE
     - SI
     - SK
-    last_update: '2026-05-21'
+    last_update: '2026-12-16'
 countries:
   AT:
     status: licensed
@@ -142,6 +143,11 @@ countries:
     via: mica_passporting
     entity: Revolut Digital Assets (Europe) Ltd
   HR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Revolut Digital Assets (Europe) Ltd
+  HU:
     status: licensed
     regime: MiCA
     via: mica_passporting

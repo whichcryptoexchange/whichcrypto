@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-24'
 entities:
 - lei: 259400JCJJ78A4ZCXP93
   legal_name: SIA AlphaRoute
@@ -21,6 +21,7 @@ entities:
     - b
     - c
     - d
+    - e
     - f
     - j
     passported_to:
@@ -35,7 +36,7 @@ entities:
     - RO
     - SI
     - SK
-    last_update: '2026-06-26'
+    last_update: '2026-12-15'
 countries:
   BG:
     status: licensed

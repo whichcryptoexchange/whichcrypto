@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-24'
 entities:
 - lei: 5067009TZLDD94Q3W662
   legal_name: Bitcoin Suisse (Europe) AG
@@ -26,28 +26,35 @@ entities:
     passported_to:
     - AT
     - BE
+    - BG
     - CY
     - CZ
     - DE
     - DK
+    - EE
     - ES
     - FI
     - FR
     - GR
     - HR
+    - HU
     - IE
     - IS
     - IT
     - LI
+    - LT
     - LU
+    - LV
+    - MT
     - NL
     - 'NO'
+    - PL
     - PT
     - RO
     - SE
     - SI
     - SK
-    last_update: '2026-08-24'
+    last_update: '2026-12-16'
 countries:
   AT:
     status: licensed
@@ -55,6 +62,11 @@ countries:
     via: mica_passporting
     entity: Bitcoin Suisse (Europe) AG
   BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
+  BG:
     status: licensed
     regime: MiCA
     via: mica_passporting
@@ -75,6 +87,11 @@ countries:
     via: mica_passporting
     entity: Bitcoin Suisse (Europe) AG
   DK:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
+  EE:
     status: licensed
     regime: MiCA
     via: mica_passporting
@@ -104,6 +121,11 @@ countries:
     regime: MiCA
     via: mica_passporting
     entity: Bitcoin Suisse (Europe) AG
+  HU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
   IE:
     status: licensed
     regime: MiCA
@@ -124,7 +146,22 @@ countries:
     regime: MiCA
     via: home_state
     entity: Bitcoin Suisse (Europe) AG
+  LT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
   LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
+  LV:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
+  MT:
     status: licensed
     regime: MiCA
     via: mica_passporting
@@ -135,6 +172,11 @@ countries:
     via: mica_passporting
     entity: Bitcoin Suisse (Europe) AG
   'NO':
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Bitcoin Suisse (Europe) AG
+  PL:
     status: licensed
     regime: MiCA
     via: mica_passporting
