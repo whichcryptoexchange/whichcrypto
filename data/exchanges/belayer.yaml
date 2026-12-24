@@ -4,7 +4,7 @@ eu_status: authorised
 sources:
 - name: ESMA interim MiCA register (CASPS.csv)
   url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
-  retrieved: '2026-11-18'
+  retrieved: '2026-12-24'
 entities:
 - lei: 64882N0ABXS71817AI18
   legal_name: Belayer ООD
@@ -21,13 +21,169 @@ entities:
     - e
     - i
     passported_to:
+    - AT
+    - BE
     - BG
-    last_update: '2026-04-28'
+    - CY
+    - CZ
+    - DE
+    - DK
+    - EE
+    - ES
+    - FI
+    - FR
+    - GR
+    - HR
+    - HU
+    - IE
+    - IT
+    - LT
+    - LU
+    - LV
+    - MT
+    - NL
+    - PL
+    - PT
+    - RO
+    - SE
+    - SI
+    - SK
+    last_update: '2026-12-22'
 countries:
+  AT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  BE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
   BG:
     status: licensed
     regime: MiCA
     via: home_state
+    entity: Belayer ООD
+  CY:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  CZ:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  DE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  DK:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  EE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  ES:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  FI:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  FR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  GR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  HR:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  HU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  IE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  IT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  LT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  LU:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  LV:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  MT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  NL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  PL:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  PT:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  RO:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  SE:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  SI:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
+    entity: Belayer ООD
+  SK:
+    status: licensed
+    regime: MiCA
+    via: mica_passporting
     entity: Belayer ООD
 company_facts:
 - lei: 64882N0ABXS71817AI18

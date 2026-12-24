@@ -1,0 +1,29 @@
+id: sparkasse-k-lnbonn
+brand: Sparkasse KölnBonn
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-24'
+entities:
+- lei: 5299001ADI8FLGT0GU28
+  legal_name: Sparkasse KölnBonn
+  commercial_name: Sparkasse KölnBonn
+  home_state: DE
+  regulator: Federal Financial Supervisory Authority (BaFin)
+  website: https://www.sparkasse-koelnbonn.de
+  records:
+  - authorised: '2026-12-14'
+    withdrawn: null
+    status: authorised
+    services:
+    - e
+    passported_to:
+    - DE
+    last_update: '2026-12-10'
+countries:
+  DE:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Sparkasse KölnBonn

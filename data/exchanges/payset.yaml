@@ -1,0 +1,31 @@
+id: payset
+brand: Payset
+eu_status: authorised
+sources:
+- name: ESMA interim MiCA register (CASPS.csv)
+  url: https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv
+  retrieved: '2026-12-24'
+entities:
+- lei: 648800JPPMVG3GEZTM74
+  legal_name: Payset, SIA
+  commercial_name: Payset
+  home_state: LV
+  regulator: Latvijas Banka
+  website: null
+  records:
+  - authorised: '2026-12-09'
+    withdrawn: null
+    status: authorised
+    services:
+    - a
+    - c
+    - d
+    - j
+    passported_to: []
+    last_update: '2026-12-18'
+countries:
+  LV:
+    status: licensed
+    regime: MiCA
+    via: home_state
+    entity: Payset, SIA
