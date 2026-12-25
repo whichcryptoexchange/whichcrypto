@@ -17,6 +17,12 @@ countries:
 news_mentions:
 - source: The Block
   category: general
+  title: BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger
+  url: https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490
+  published: '2026-12-22'
+  retrieved: '2026-12-25'
+- source: The Block
+  category: general
   title: Coldcard exploiter moves 45% of funds stolen from ‘Wave 3’ attacks, Galaxy says
   url: https://www.theblock.co/news/defi/2026-09-07-coldcard-exploiter-moves-wave-3-413661
   published: '2026-09-07'
