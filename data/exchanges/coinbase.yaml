@@ -295,6 +295,38 @@ third_party_reviews:
   url: https://apps.apple.com/us/app/coinbase-buy-crypto-stocks/id886427730?uo=4
   retrieved: '2026-12-30'
 news_mentions:
+- source: The Block
+  category: general
+  title: 'Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more
+    slide'
+  url: https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332
+  published: '2026-12-31'
+  retrieved: '2027-01-02'
+- source: Cointelegraph
+  category: general
+  title: Why Coinbase may need a new clearinghouse for Bitcoin perpetuals
+  url: https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-30'
+  retrieved: '2027-01-02'
+- source: Cointelegraph
+  category: general
+  title: US judge freezes approvals for stock perps on Coinbase and Kalshi
+  url: https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-30'
+  retrieved: '2027-01-02'
+- source: Cointelegraph
+  category: general
+  title: Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto
+  url: https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+  published: '2026-12-30'
+  retrieved: '2027-01-02'
+- source: The Block
+  category: general
+  title: Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director
+    says
+  url: https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033
+  published: '2026-12-30'
+  retrieved: '2027-01-02'
 - source: Cointelegraph
   category: general
   title: Kazakhstan court orders curbs on Coinbase, BingX and four others
@@ -314,37 +346,6 @@ news_mentions:
   url: https://www.theblock.co/news/web3/2026-10-20-stablecoins-move-400-million-per-hour-421111
   published: '2026-10-20'
   retrieved: '2026-10-21'
-- source: The Block
-  category: general
-  title: Aave V4 on Base adds Coinbase tokenized stocks as collateral for USDC loans
-  url: https://www.theblock.co/news/defi/2026-09-25-aave-v4-on-base-adds-coinbase-tokenized-stocks-as-collateral-for-usdc-loans-416372
-  published: '2026-09-25'
-  retrieved: '2026-09-26'
-- source: The Block
-  category: general
-  title: Brooklyn man gets up to 12 years over $16 million Coinbase social engineering scheme
-  url: https://www.theblock.co/news/regulation/2026-09-24-brooklyn-man-12-years-scheme-416231
-  published: '2026-09-24'
-  retrieved: '2026-09-26'
-- source: The Block
-  category: general
-  title: Coinbase rebrands Base App back to Coinbase Wallet after just over a year as social experiment
-    falls short
-  url: https://www.theblock.co/news/defi/2026-09-10-coinbase-rebrands-base-app-back-to-coinbase-wallet-after-just-over-a-year-as-social-experiment-falls-short-414115
-  published: '2026-09-10'
-  retrieved: '2026-09-13'
-- source: The Block
-  category: general
-  title: Coinbase, Moov to bring stablecoin payment infrastructure to community banks and credit unions
-  url: https://www.theblock.co/news/business/2026-09-10-coinbase-moov-bring-stablecoin-payment-infrastructure-community-banks-credit-unions-414153
-  published: '2026-09-10'
-  retrieved: '2026-09-13'
-- source: The Block
-  category: general
-  title: Coinbase-backed Router Protocol to shut down, burn 303 million ROUTE tokens
-  url: https://www.theblock.co/news/defi/2026-09-06-coinbase-backed-router-protocol-to-shut-down-burn-303-million-route-tokens-413618
-  published: '2026-09-06'
-  retrieved: '2026-09-08'
 company_facts:
 - lei: 984500F14CA4571AAC11
   registered_office:
